@@ -2,12 +2,19 @@
   "name": "KlikBill - AI Budžet",
   "short_name": "KlikBill",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#070b12",
   "theme_color": "#070b12",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "https://githubusercontent.com",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "https://wikimedia.org",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
