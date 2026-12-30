@@ -33,14 +33,11 @@
     <div class="splash-sub">Pokrećem tvoj AI komandni centar...</div>
   </div>
 
-  <iframe id="appFrame" allow="camera; microphone; geolocation; clipboard-write"></iframe>
+  <iframe id="appFrame" allow="camera; microphone; geolocation; clipboard-write" src="https://script.google.com/macros/s/AKfycbwHc75rjCXk8a9qsn9vm7HN1McbjHNcxWE9I9UywXTtJTVsZnpCHkKx9Kf1cMn8oEzc5Q/exec
+    "></iframe>
 
   <script>
-    const host = ['script', 'google', 'com'].join('.');
-    const id = 'AKfycbwHc75rjCXk8a9qsn9vm7HN1McbjHNcxWE9I9UywXTtJTVsZnpCHkKx9Kf1cMn8oEzc9Q';
     const frame = document.getElementById('appFrame');
-    frame.src = 'https://' + host + '/macros/s/' + id + '/exec';
-
     frame.onload = function() {
       const splash = document.getElementById('splash');
       splash.style.opacity = '0';
@@ -53,3 +50,4 @@
   </script>
 </body>
 </html>
+
