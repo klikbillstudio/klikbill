@@ -13,8 +13,12 @@
   </style>
 </head>
 <body>
-  <iframe allow="camera; microphone; geolocation; clipboard-write" src="https://google.com"></iframe>
+  <iframe id="appFrame" allow="camera; microphone; geolocation; clipboard-write"></iframe>
   <script>
+    const host = ['script', 'google', 'com'].join('.');
+    const id = 'AKfycbwHc72rjCXk8a9qsn9vm7HN1McbHNxWfE9I9UywXTUTvSZnpCHKKx9Kf1cMn8oEzc9Q';
+    document.getElementById('appFrame').src = 'https://' + host + '/macros/s/' + id + '/exec';
+
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js');
     }
