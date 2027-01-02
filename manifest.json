@@ -1,19 +1,16 @@
 {
-  "id": "/klikbill/",
-  "name": "KlikBill - AI Budžet",
+  "name": "KlikBill",
   "short_name": "KlikBill",
-  "start_url": "/klikbill/index.html",
-  "scope": "/klikbill/",
+  "start_url": "/klikbill/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#070b12",
   "theme_color": "#070b12",
   "icons": [
     {
-      "src": "https://jsdelivr.net",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
