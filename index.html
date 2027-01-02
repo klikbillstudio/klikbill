@@ -2,52 +2,15 @@
 <html lang="sr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#070b12">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KlikBill</title>
-  <link rel="manifest" href="manifest.json">
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; height: 100%; overflow: hidden; background: #070b12; }
-    #splash {
-      position: fixed; inset: 0; background: radial-gradient(circle at 50% 40%, #0f2922 0%, #070b12 70%);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      color: #f1f5f9; z-index: 10; transition: opacity 0.4s ease;
-    }
-    .pulse-ring {
-      width: 96px; height: 96px; border-radius: 50%; border: 3px solid #10b981;
-      box-shadow: 0 0 25px rgba(16, 185, 129, 0.5); overflow: hidden;
-      animation: pulse 1.6s infinite ease-in-out;
-    }
-    .pulse-ring img { width: 100%; height: 100%; object-fit: cover; }
-    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.07); } }
-    .splash-title { margin-top: 16px; font-size: 22px; font-weight: 800; letter-spacing: 2px; color: #fbbf24; }
-    .splash-sub { margin-top: 6px; font-size: 12px; color: #94a3b8; }
     iframe { width: 100%; height: 100%; border: none; display: block; }
   </style>
 </head>
 <body>
-  <div id="splash">
-    <div class="pulse-ring"><img src="./icon.png" alt="KlikBill"></div>
-    <div class="splash-title">KLIKBILL</div>
-    <div class="splash-sub">Pokrećem tvoj AI komandni centar...</div>
-  </div>
-
-  <iframe id="appFrame" allow="camera; microphone; geolocation; clipboard-write" src="https://script.google.com/macros/s/AKfycbwHc75rjCXk8a9qsn9vm7HN1McbjHNcxWE9I9UywXTtJTVsZnpCHkKx9Kf1cMn8oEzc5Q/exec
-    "></iframe>
-
-  <script>
-    const frame = document.getElementById('appFrame');
-    frame.onload = function() {
-      const splash = document.getElementById('splash');
-      splash.style.opacity = '0';
-      setTimeout(() => splash.style.display = 'none', 400);
-    };
-
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js');
-    }
-  </script>
+  <iframe src="https://google.com" allow="camera; geolocation; microphone"></iframe>
 </body>
 </html>
-
